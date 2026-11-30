@@ -18,6 +18,11 @@
     background-color: #34453d;
 }
 
+nav {
+    display: flex;
+    justify-content: center;
+}
+
 img.profile-picture {
     object-fit: cover;
     width: 300px;
@@ -42,6 +47,28 @@ html {
     margin: 15px;
     border: 1px solid #34453d;
 }
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    text-align: center;
+    font-size: 3.5rem;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    text-align: center;
+    font-size: 2.5rem
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
 
 * {
     box-sizing: border-box;

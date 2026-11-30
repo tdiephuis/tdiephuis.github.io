@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,15 +8,22 @@
     <title>Thomas Diephuis - Portfolio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
    <header> 
     <h1>
       Thomas Diephuis
       <svg viewBox="0 0 100 100" width="50" height="50">
-      <circle cx="50" cy="50" r="20" fill="lightblue" />
+      <circle cx="32" cy="75" r="25" fill="rgba(255, 173, 102)" />
+      <rect x="0" y="60" width="65" height="4" fill="#34453d" />
+      <rect x="10" y="24" width="45" height="36" fill="#34453d" />
+      <rect x="20" y="32" width="25" height="5" fill="#ceded7" />
+      <rect x="30" y="32" width="5" height="20" fill="#ceded7" />
+      <rect x="30" y="83" width="5" height="3" fill="#34453d" />
+      <circle cx="22" cy="75" r="4" fill="#34453d" />
+      <circle cx="42" cy="75" r="4" fill="#34453d" />
       </svg>
     </h1>
-    <p>Ik ben Thomas, 43, Nederland, Alkmaar.</p>
+    <p>43/Nederland/Alkmaar</p>
     <nav>
       <a class="nav-link" href="#over-mij">Over mij</a>
       <a class="nav-link" href="#projecten">Projecten</a>
@@ -26,19 +33,21 @@
     </header>
 
     <main>
+
     <section class="pagina-sectie" id="over-mij">
       <figure>
         <img class="profile-picture" src="me_thomas.jpg.jpg" alt="Thomas Diephuis">
         <figcaption>Bij ICT vanaf Morgen / Softpool in 2026</figcaption>
+      </figure>
         <h2>Over mij</h2>
         <video controls>
-          <source type="video/mp4">
-          <source type="video/webm">
+          <source type="video/mp4" src="">
+          <source type="video/webm" src="">
           Uw browser ondersteunt deze video niet.
         </video>
         <p>
            Zolang ik mij kan herinneren hebben twee dingen mij geboeid: Hoe dingen werken; en vanuit niets, iets maken, zowel op technisch als kunstzinnig vlak.<br>
-           Dat zie je terug in mijn hobby's: Ik sleutel, maak graag beeldende kunst, (electronische) muziek en ik ben amateur-horlogemaker.<br> 
+           Dat zie je terug in mijn hobby's: Ik sleutel aan mijn voertuigen, maak graag beeldende kunst, (electronische) muziek en ik ben amateur-horlogemaker.<br> 
            In mijn vroege kindertijd hadden wij thuis <em>géén</em> computers, een bewuste keus van mijn ouders.<br>
            Toch, midden/eind jaren 90 raakte mijn vader in de ban van de PC en trok mij daarin mee.<br>
         </p>
@@ -48,7 +57,7 @@
            Een tijd was ik niet achter de computer(s) weg te slaan, maar uiteindelijk heb ik er niet mijn werk van gemaakt, tegen de adviezen van mijn vader in.. (Sorry pap!)<br>
            In 2026, na een periode ziek thuis te hebben gezeten van werk wat geen voldoening gaf, ben ik daar op 43-jarige leeftijd op terug gekomen.<br>           
         </p>
-      </figure>
+      
       <h2>Vaardigheden</h2>
       <ul>
         <li data-niveau="basis">HTML</li>
@@ -63,7 +72,7 @@
         </thead>
         <tbody>
           <tr><td>1 HTML</td><td>1.2 gevorderd</td><td>bezig</td></tr>
-          <tr colspan="3"><td>Updates verschijnen hier</td></tr>
+          <tr><td colspan="3">Updates verschijnen hier</td></tr>
         </tbody>
       </table>
     </section>
@@ -97,9 +106,9 @@
         <fieldset>
           <legend>Maak contact</legend>
           <label for="naam">Naam</label>
-          <input id="naam" type="text" name="naam" required />
+          <input id="naam" type="text" name="naam" required>
           <label for="email">E-mail</label>
-          <input id="email" type="email" name="email" required />
+          <input id="email" type="email" name="email" required>
           <label for="onderwerp">Onderwerp</label>
           <select id="onderwerp">
             <option>Vraag</option>
@@ -111,6 +120,24 @@
         </fieldset> 
       </form>
     </section>
+
+    <canvas id="mijnCanvas" width="200" height="50"></canvas>
+    <script>
+      const canvas = document.querySelector("#mijnCanvas");
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "rgba(255, 173, 102)";
+      ctx.fillRect(0, 10, 40, 10);
+      ctx.fillRect(50, 10, 40, 10);
+      ctx.fillRect(100, 10, 40, 10);
+      ctx.fillRect(150, 10, 40, 10);
+    </script>
+
+    <a href="#top" title="Terug naar Boven" aria-label="terug naar boven">
+      <svg viewBox="0 0 50 50" width="50" height="50">
+        <rect x="13" y="20" width="25" height="20" fill="#34453d"/>
+        <polygon points="0,25 25,0 50,25" fill="#34453d"/>
+      </svg>
+    </a>
 
     <footer>© 2026</footer>
    </main>         
