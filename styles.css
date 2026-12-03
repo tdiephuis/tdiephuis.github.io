@@ -30,12 +30,12 @@ img.profile-picture {
 }
 
 html {
-    background-color: #ceded7;
+    background-color: #ceded7; /* opdracht 2.5: specificity 1 (tag) */
     color: #34453d;
 }
 
 .project-kaart {
-    background-color: rgba(255, 173, 102);
+    background-color: rgba(255, 173, 102); /* opdracht 2.5: specificity 10 (class) -deze regel wint; hogere specificity. */
     padding: 5px;
     margin: 10px;
     border: 2px solid #34453d;
