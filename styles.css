@@ -88,3 +88,7 @@ p {
     box-sizing: border-box;
 }
 
+@media (max-width: 600px) {
+    #projecten {flex-direction: column;}
+    .pagina-layout {grid-template-columns: 1fr;}
+}
