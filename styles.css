@@ -1,23 +1,30 @@
+:root {
+    --kleur-donker: #34453d;
+    --kleur-licht: #ceded7;
+    --kleur-contrast: rgba(255, 173, 102);
+    --kleur-contrast-licht: rgba(255, 200, 150);
+}
+
 .nav-link {
-    background-color: #ceded7;
-    color: black;
+    background-color: var(--kleur-licht);
+    color: var(--kleur-donker);
     font-family: sans-serif;
     text-decoration: none;
     padding: 5px;
-    border: 2px solid #34453d;
+    border: 2px solid var(--kleur-donker);
     border-radius: 5px;
     transition: background-color 0.5s ease, transform 0.5s ease;
 }
 
 .nav-link:hover {
-    background-color: #34453d;
-    color: #ceded7;
+    background-color: var(--kleur-donker);
+    color: var(--kleur-licht);
 
 }
 
 .nav-link:focus {
-    color: rgba(255, 173, 102) ;
-    background-color: #34453d;
+    color: var(--kleur-contrast);
+    background-color: var(--kleur-donker);
 }
 
 nav {
@@ -34,8 +41,8 @@ img.profile-picture {
 }
 
 html {
-    background-color: #ceded7; /* opdracht 2.5: specificity 1 (tag) */
-    color: #34453d;
+    background-color: var(--kleur-licht); /* opdracht 2.5: specificity 1 (tag) */
+    color: var(--kleur-donker);
 }
 
 #projecten {
@@ -45,22 +52,22 @@ html {
 }
 
 .project-kaart {
-    background-color: rgba(255, 173, 102); /* opdracht 2.5: specificity 10 (class) -deze regel wint; hogere specificity. */
+    background-color: var(--kleur-contrast); /* opdracht 2.5: specificity 10 (class) -deze regel wint; hogere specificity. */
     padding: 0.5rem 2rem;
     margin: 10px;
-    border: 2px solid #34453d;
+    border: 2px solid var(--kleur-donker);
     border-radius: 10px;
     transition: background-color 1s ease;
 }
 
 .project-kaart:hover {
-    background-color: rgba(255, 200, 150);
+    background-color: var(--kleur-contrast-licht);
 }
 
 .pagina-sectie {
     padding: 15px;
     margin: 5px;
-    border: 1px solid #34453d;
+    border: 1px solid var(--kleur-donker);
     border-radius: 5px;
 }
 
