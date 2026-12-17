@@ -99,3 +99,7 @@ p {
     #projecten {flex-direction: column;}
     .pagina-layout {grid-template-columns: 1fr;}
 }
+
+@media (prefers-reduced-motion: reduce) {
+    * {transition: none !important; animation: none !important;}
+}
