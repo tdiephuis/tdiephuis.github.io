@@ -57,11 +57,12 @@ html {
     margin: 10px;
     border: 2px solid var(--kleur-donker);
     border-radius: 10px;
-    transition: background-color 1s ease;
+    transition: background-color 1s ease, transform 1s ease;
 }
 
 .project-kaart:hover {
     background-color: var(--kleur-contrast-licht);
+    transform: scale(1.03);
 }
 
 .pagina-sectie {
@@ -82,6 +83,7 @@ h1 {
     line-height: 1.5;
     text-align: left;
     font-size: 3.5rem;
+    animation: inschuiven 3s ease-out;
 }
 
 h2, h3, h4, h5, h6 {
@@ -109,4 +111,9 @@ p {
 
 @media (prefers-reduced-motion: reduce) {
     * {transition: none !important; animation: none !important;}
+}
+
+@keyframes inschuiven {
+    from {opacity: 0; transform: translateX(150px);}
+    to {opacity: 1; transform: translateX(0);}
 }
