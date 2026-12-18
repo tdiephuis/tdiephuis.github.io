@@ -34,15 +34,24 @@ nav {
     z-index: 100;
 }
 
+video {
+    margin-left: 1.5rem;
+}
+
 img.profile-picture {
     object-fit: cover;
-    width: 300px;
-    height: 300px;
+    width: 320px;
+    height: 240px;
+    margin-top: 1.5rem;      
 }
 
 html {
     background-color: var(--kleur-licht); /* opdracht 2.5: specificity 1 (tag) */
     color: var(--kleur-donker);
+}
+
+#over-mij h2, p {
+    margin-left: 1.5rem;
 }
 
 #projecten {
@@ -51,9 +60,20 @@ html {
     justify-content: space-between;
 }
 
+#vaardigheden-voortgang {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-evenly;
+    width: calc(100% - 3rem);
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--kleur-donker);
+    border-radius: 5px;
+}
+
 .project-kaart {
     background-color: var(--kleur-contrast); /* opdracht 2.5: specificity 10 (class) -deze regel wint; hogere specificity. */
-    padding: 0.5rem 2rem;
+    padding: 0.5rem 1rem;
     margin: 10px;
     border: 2px solid var(--kleur-donker);
     border-radius: 10px;
@@ -66,8 +86,8 @@ html {
 }
 
 .pagina-sectie {
-    padding: 15px;
-    margin: 5px;
+    padding: 10px;    
+    margin: 2px 5px;
     border: 1px solid var(--kleur-donker);
     border-radius: 5px;
 }
@@ -80,28 +100,40 @@ html {
 
 h1 {
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: 3rem;
     line-height: 1.5;
     text-align: left;
-    font-size: 3.5rem;
-    animation: inschuiven 3s ease-out;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    animation: inschuiven 2s ease-out;
+}
+
+#kort-intro {
+    animation: inschuiven-richting 1s ease-out;
 }
 
 h2, h3, h4, h5, h6 {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
     text-align: left;
-    font-size: 2rem
+    font-size: 1.5rem;
 }
 
 p {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
     text-align: left;
-    font-size: 1.2rem;
+    font-size: 1.2rem;    
+    margin-bottom: 2rem;    
 }
 
 * {
     box-sizing: border-box;
+}
+
+#contact {
+    width: calc(100% - 10rem);
+    margin: 0 auto;
+    text-align: right;
 }
 
 @media (max-width: 600px) {
@@ -115,5 +147,10 @@ p {
 
 @keyframes inschuiven {
     from {opacity: 0; transform: translateX(150px);}
+    to {opacity: 1; transform: translateX(0);}
+}
+
+@keyframes inschuiven-richting {
+    from {opacity: 0; transform: translateX(-150px);}
     to {opacity: 1; transform: translateX(0);}
 }
